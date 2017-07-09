@@ -1,5 +1,9 @@
 Index of Personal Public Repositories
 =====================================
+IMPORTANT DISCLAIMER: Most of these repositories do not actually hold any code, nor do they attempt to persuade any given individual to think or feel or do anything. These are artistic works, Documentation if you will in the form of Github Repositories for Art-based Research Projects. If there should be any doubt whatsoever about any of this, then either don't read it, move on, or you can contact me directly and I will remove anything that does not fit my highest standards of decency and prudence. I would not want to inadvertently post anything online that could harm anyone. In fact, the reason I created these was to try to find ways to make the world a safer place, using all of the gifts and talents that I have been grateful to receive. With that being said, I have gone at great lengths to ensure that no secret messages accidentally appear anywhere in my work that could be the cause of some confusion whatsoever in anyone. But there's a limit to what I can do. If someone is sick enough to try to read things into my work where there is nothing to read, I can't be held accountable for their thoughts or actions. But like I said, if anyone so much as suspects that there might accidentally be something anywhere on this account that could be misinterpreted, please contact me immediately and I will repair the ambiguity, disambiguate further so that no wrong interpretations can be made of what is mostly just text in Markdown format. But it is public, and I must take responsibility for it.
+
+CONCEPT OF WORK: I was profoundly, earnestly inspired by a TEDTalk I saw a few years back, given by US Navy Admiral James Stavridis on the concept of "Open Source Security". Given that I had already been working as a visual artist and musical composer for most of my life, and had begun documenting my many artistic projects on this Github account, I decided to do a comprehensive analysis of the idea of having an "algorithm" of some sort that could never be corrupted. That is to say, no matter what came after it was written and run, it could never in any way possible be used to do anything other than the highest, greatest good. I realize that these are high standards and it is possibly impossible to accomplish or attain what is essentially an ideal, but that is what all of this is in any case: This is a concrete attempt at an exploration of the concept of something so good that it can only ever do good no matter what one tries to do with it, so much so that intentionally trying to cause harm or strife or pain or suffering or grief with it will always fail, universally, and only cause good to augment in the world, or be amplified. Call it a "Always Only Good Pass Filter" design concept.
+Reference for part of the inspiration to do only good with my many talents (ORIENTATION/REORIENTATION, SITUATION/SITUATEDNESS, etc.). https://www.ted.com/talks/james_stavridis_how_nato_s_supreme_commander_thinks_about_global_security
 
 ![ANTIOS] (https://historiotheque.files.wordpress.com/2016/01/antios_tm_03oct15f_final_for_now.jpg)
 
@@ -19,6 +23,7 @@ Index of Personal Public Repositories
   * [CourseMats] (https://github.com/antiface/CourseMats)
   * [Quickrefs] (https://github.com/antiface/Quickrefs)
   * [CrossRefs] (https://github.com/antiface/CrossRefs)
+  * [Refcards] (https://github.com/antiface/Refcards)
 
 #### EXTREME PHILOSOPHY - THEORETICAL SCAN-PATHS
   * [ExtremePhilosophy] (https://github.com/antiface/ExtremePhilosophy)
@@ -65,8 +70,8 @@ Index of Personal Public Repositories
 
 - - - - -
 
-Important Forks
-===============
+Important Forks (NOT UNDER THE A.G. LICENSE)
+============================================
 * [Think Python] (https://github.com/antiface/ThinkPython)
 * [Think Python 2] (https://github.com/antiface/ThinkPython2)
 * [Think Complexity] (https://github.com/antiface/ThinkComplexity)
@@ -97,4 +102,5 @@ Game Theory (GT)
 * [An implementation of Counterfactual Regret Minimization (CFR) via Temporal Difference (TD) learning] (https://github.com/antiface/td_cfr)
 * [Pareto_Regret_Frontier](https://github.com/antiface/Pareto_Regret_Frontier)
 
-<a rel="license" href="http://creativecommons.org/licenses/by-nc-nd/2.5/ca/deed.en_GB"><img alt="Creative Commons Licence" style="border-width:0" src="http://i.creativecommons.org/l/by-nc-nd/2.5/ca/80x15.png" /></a><br />This work by <a xmlns:cc="http://creativecommons.org/ns#" href="http://alexgagnon.com" property="cc:attributionName" rel="cc:attributionURL">Alex Gagnon</a> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-nd/2.5/ca/deed.en_GB">Creative Commons Attribution-NonCommercial-NoDerivs 2.5 Canada License</a>.
+[A.G. (c) 2016. ![A.G. (c) 2016. All Rights Reserved]
+(https://historiotheque.files.wordpress.com/2016/11/ag_signature_official_2015_50px_cropped.jpg) All Rights Reserved.](http://alexgagnon.com)
